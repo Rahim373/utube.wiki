@@ -1,2 +1,2 @@
-* Home
-* Installation
+* [Home](/Home)
+* [Installation](/Installation)
